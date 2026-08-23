@@ -1,4 +1,4 @@
-<h1 align="center">Seb</h1>
+<h1 align="center">Hey, I'm Seb </h1>
 <p align="center">CE-bound gap year student in Mexico City · Backend dev · Applying to Fall 2027</p>
 
 ---
@@ -20,13 +20,6 @@ Applying to Computer Engineering programs for Fall 2027, eyeing quant dev / HFT 
 ![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![HTMX](https://img.shields.io/badge/-HTMX-3D72D7?style=flat-square&logo=htmx&logoColor=white)
-
-### Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=sebmengom&show_icons=true&theme=default" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sebmengom&layout=compact" height="150" />
-</p>
 
 ### Reach me
 
