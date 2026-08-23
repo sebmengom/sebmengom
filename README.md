@@ -7,6 +7,7 @@
 
 - 💼 **Junior Python Developer @ Leeuwwolk** — FastAPI/OCR/LLM backend systems for legal document processing
 - 📈 **upset.bet** — sports analytics platform, NFL predictive model (HOOT) beating Vegas closing lines
+- 🧮 **[Porosim](https://github.com/sebmengom/porosim)** — percolation simulator in C++, Disjoint Set Union implemented from scratch
 
 ### Where I'm headed
 
