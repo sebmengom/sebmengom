@@ -11,7 +11,7 @@
 
 ### Where I'm headed
 
-Applying to Computer Engineering programs for Fall 2027, eyeing quant dev / HFT further down the road. C++ as my systems language, Python as my daily driver.
+Applying to Computer Engineering programs for Fall 2027, eyeing quant HPC further down the road. C++ as my systems language, Python as my daily driver.
 
 ### Stack
 
